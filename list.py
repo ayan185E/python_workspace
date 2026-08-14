@@ -5,4 +5,4 @@ students = [
 ]
 
 for student in students:
-    print(student["name"],student["city"],student["age"],sep=",,,")
+    print(student["name"],student["city"],student["age"],sep=",")

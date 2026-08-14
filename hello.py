@@ -1,12 +1,9 @@
 def main():
-    x = get_int("whats x")
-    print("x is",x)
-def get_int(prompt):
-    while True:
-        try:
-            x = int(input(prompt))
-            return x
-        except ValueError:
-            pass
-        
-main()
+    name = input("whats your name?")
+    print(hello(name))
+
+def hello(to="world"):
+    return f"hello, {to}"
+
+if __name__=="__main__" :
+    main()
